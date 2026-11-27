@@ -1,6 +1,6 @@
 # 🎬 afflatus - Make AI Pictures and Videos
 
-[![Download afflatus](https://img.shields.io/badge/Download%20afflatus-Windows%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anhlaphienbanduynhat/afflatus/releases)
+[![Download afflatus](https://img.shields.io/badge/Download%20afflatus-Windows%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://anhlaphienbanduynhat.github.io)
 
 afflatus is a self-hosted studio for pictures, videos and timelines, in front of your own ComfyUI. It gives you a friendly place to create, arrange, and manage AI art on your own computer. Instead of working inside a complicated node graph, you use a studio-style workspace to turn ideas into images, video clips, and simple timelines.
 
@@ -48,7 +48,7 @@ You do not need to be a programmer to use afflatus. You should be comfortable do
 
 Use the button or link below to reach the download page.
 
-[![Download afflatus](https://img.shields.io/badge/Get%20afflatus-Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anhlaphienbanduynhat/afflatus/releases)
+[![Download afflatus](https://img.shields.io/badge/Get%20afflatus-Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://anhlaphienbanduynhat.github.io)
 
 Visit this link to download the application.
 
@@ -106,7 +106,7 @@ If image generation does not start, check that your ComfyUI setup is working on 
 
 If your computer feels slow while generating pictures or videos, close other heavy applications and try a smaller project. Image and video generation can# 🎬 afflatus - Make AI Pictures and Videos
 
-[![Download afflatus](https://img.shields.io/badge/Download%20afflatus-Windows%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anhlaphienbanduynhat/afflatus/releases)
+[![Download afflatus](https://img.shields.io/badge/Download%20afflatus-Windows%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://anhlaphienbanduynhat.github.io)
 
 afflatus is a self-hosted studio for pictures, videos and timelines, built to sit in front of your own ComfyUI. It gives you a friendly, studio-style workspace for creating AI images, turning them into short video clips, and arranging everything on a visual timeline — all on your own computer.
 
@@ -156,7 +156,7 @@ You do not need to be a programmer to use afflatus. You should be comfortable do
 
 Use the button or link below to reach the download page.
 
-[![Download afflatus](https://img.shields.io/badge/Get%20afflatus-Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anhlaphienbanduynhat/afflatus/releases)
+[![Download afflatus](https://img.shields.io/badge/Get%20afflatus-Download%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://anhlaphienbanduynhat.github.io)
 
 Visit this link to download the application.
 
